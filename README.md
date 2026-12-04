@@ -1,3 +1,10 @@
 # ITCS6190-H3-AidanLopez
 
-I learned some basics of docker, refreshed some of my knowledge of the terminal, and refreshed some of my github too 
+I learned some basics of Docker Compose, connect a python application to Redis, and work with errors.
+
+
+docker --version
+
+docker compose up
+
+docker compose down
